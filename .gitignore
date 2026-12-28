@@ -175,3 +175,31 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+# Ambiente virtual e cache
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Playwright MCP
+.playwright-mcp/
+test-results/
+playwright-report/
+
+# Configurações locais do VS Code
+.vscode/
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+.envrc
+.secrets/
+secrets/
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Evidências de execução
+evidencias/
